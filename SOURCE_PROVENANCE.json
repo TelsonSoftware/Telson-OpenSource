@@ -1,0 +1,30 @@
+[
+  {
+    "Archive": "org.documentfoundation.libreoffice_135_src.tar.gz",
+    "Component": "LibreOffice",
+    "Size": 1055985079,
+    "SHA256": "a5eed739d8d4fe1da026136d8a53312c0fa4c35b45867fb996dc3660d8e9b516",
+    "UpstreamURL": "https://f-droid.org/repo/org.documentfoundation.libreoffice_135_src.tar.gz"
+  },
+  {
+    "Archive": "liberation-sans-narrow_1.07.6_5462920fee502b688604472e65af49af951bdd56.zip",
+    "Component": "Liberation Sans Narrow",
+    "Size": 702684,
+    "SHA256": "d7b6ec17ff5024447cc69ee6995aedbeef0995446436a5dd34f587cbdbfef882",
+    "UpstreamURL": "https://github.com/liberationfonts/liberation-sans-narrow/archive/5462920fee502b688604472e65af49af951bdd56.zip"
+  },
+  {
+    "Archive": "rhwptopdf_4f228ad1d6546fc97cc945b8c8a2f6c3f594a63b.zip",
+    "Component": "rhwptopdf",
+    "Size": 4507087,
+    "SHA256": "755c2916d85c103ff167a27d366b0aa38803bb09e3582fb2ea60281237de404e",
+    "UpstreamURL": "https://github.com/sanguneo/rhwptopdf/archive/4f228ad1d6546fc97cc945b8c8a2f6c3f594a63b.zip"
+  },
+  {
+    "Archive": "liberation-narrow-fonts-1.07.6.tar.gz",
+    "Component": "Liberation Sans Narrow 1.07.6",
+    "Size": 676777,
+    "SHA256": "5244818c804dd590d7852d49ab08b18edaaecc54a70e3f79a0779235c5a751c8",
+    "UpstreamURL": "https://github.com/liberationfonts/liberation-sans-narrow/files/2579430/liberation-narrow-fonts-1.07.6.tar.gz"
+  }
+]
